@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            width: 350px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>Event Registration Form</h2>
+
+    <form action="index.html">
+        <label>Name:</label><br>
+        <input type="text" name="name" placeholder="Enter your name"><br><br>
+
+        <label>Email ID:</label><br>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" placeholder="Enter your phone number"><br><br>
+
+        <label>Event Type:</label><br>
+        <select name="event">
+            <option value="">Select Event</option>
+            <option value="technical">Technical Workshop</option>
+            <option value="cultural">Cultural Event</option>
+            <option value="sports">Sports Event</option>
+            <option value="business">Business Seminar</option>
+        </select><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+</body>
+</html>
